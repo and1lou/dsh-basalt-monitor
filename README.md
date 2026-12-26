@@ -1,5 +1,7 @@
 # Basalt Monitor（DSH 插件）
 
+[简体中文](README.md) | [English](README.en.md)
+
 DeepSeek Harness 右侧边栏插件：实时显示 Basalt 大模型推理服务的运行状态。界面和交互参考了 `opencode-basalt-monitor`，但这里是独立的 DSH 插件实现（Host + Client），不依赖 OpenCode。
 
 ## 功能
