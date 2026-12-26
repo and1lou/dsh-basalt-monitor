@@ -28,6 +28,8 @@ Install from npm:
 dsh plugin add dsh-basalt-monitor
 ```
 
+> For the first 24 hours after a release, pnpm may not resolve the newest version yet; to try it immediately, name the version, for example `dsh plugin add dsh-basalt-monitor@0.1.2`.
+
 Source code: [and1lou/dsh-basalt-monitor](https://github.com/and1lou/dsh-basalt-monitor).
 
 ## Configuration

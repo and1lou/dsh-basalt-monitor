@@ -28,6 +28,8 @@ DeepSeek Harness 右侧边栏插件：实时显示 Basalt 大模型推理服务�
 dsh plugin add dsh-basalt-monitor
 ```
 
+> 刚发布的 24 小时内，pnpm 可能还不会解析到最新版；立即试用可指定版本，例如 `dsh plugin add dsh-basalt-monitor@0.1.2`。
+
 插件源码位于 [and1lou/dsh-basalt-monitor](https://github.com/and1lou/dsh-basalt-monitor)。
 
 ## 配置
