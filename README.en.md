@@ -29,7 +29,7 @@ Install from npm:
 dsh plugin add dsh-basalt-monitor
 ```
 
-> For the first 24 hours after a release, pnpm may not resolve the newest version yet; to try it immediately, name the version, for example `dsh plugin add dsh-basalt-monitor@0.1.3`.
+> For the first 24 hours after a release, pnpm may not resolve the newest version yet; to try it immediately, name the version, for example `dsh plugin add dsh-basalt-monitor@0.1.4`.
 
 Source code: [and1lou/dsh-basalt-monitor](https://github.com/and1lou/dsh-basalt-monitor).
 
@@ -53,7 +53,7 @@ Click the gear button in the panel header to open **Connection settings**:
 
 ## Requirements
 
-- DeepSeek Harness `0.3.0-rc.5` or a compatible `0.3.x` (uses the right-sidebar `sidebarRightTabs` / `sidebarRight` extension points)
+- DeepSeek Harness `0.3.0-rc.5` through `0.3.x`, or `0.4.0-rc.1` through `0.4.x` (verified on `0.3.0-rc.5` and `0.4.0-rc.1`; uses the right-sidebar `sidebarRightTabs` / `sidebarRight` extension points)
 - A Basalt service exposing `GET /metrics` with `Authorization: Bearer <key>`
 
 ## Development

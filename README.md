@@ -29,7 +29,7 @@ DeepSeek Harness 右侧边栏插件：实时显示 Basalt 大模型推理服务�
 dsh plugin add dsh-basalt-monitor
 ```
 
-> 刚发布的 24 小时内，pnpm 可能还不会解析到最新版；立即试用可指定版本，例如 `dsh plugin add dsh-basalt-monitor@0.1.3`。
+> 刚发布的 24 小时内，pnpm 可能还不会解析到最新版；立即试用可指定版本，例如 `dsh plugin add dsh-basalt-monitor@0.1.4`。
 
 插件源码位于 [and1lou/dsh-basalt-monitor](https://github.com/and1lou/dsh-basalt-monitor)。
 
@@ -53,7 +53,7 @@ dsh plugin add dsh-basalt-monitor
 
 ## 环境要求
 
-- DeepSeek Harness `0.3.0-rc.5` 或兼容的 `0.3.x`（右侧边栏 `sidebarRightTabs` / `sidebarRight` 扩展点）
+- DeepSeek Harness `0.3.0-rc.5` 至 `0.3.x`，或 `0.4.0-rc.1` 至 `0.4.x`（已在 `0.3.0-rc.5` 和 `0.4.0-rc.1` 上验证；使用右侧边栏 `sidebarRightTabs` / `sidebarRight` 扩展点）
 - Basalt 服务提供 `GET /metrics`，鉴权方式为 `Authorization: Bearer <key>`
 
 ## 开发
