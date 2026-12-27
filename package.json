@@ -1,6 +1,6 @@
 {
   "name": "dsh-basalt-monitor",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Basalt LLM runtime monitor for the DeepSeek Harness right sidebar.",
   "license": "MIT",
   "author": "and1lou",

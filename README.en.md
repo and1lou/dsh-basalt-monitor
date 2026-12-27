@@ -13,12 +13,13 @@ A DeepSeek Harness right-sidebar plugin that shows the runtime status of a Basal
 - **Totals**: request count, output tokens, cache reuse rate, and best decode / prefill speed
 - **Recent requests**: details of the last request and a list of recent requests
 - **Connection settings**: configure the Basalt service address (`IP:port` or a full URL) and API key from the gear button in the panel header
-- **Offline handling**: on connection failure or timeout the panel shows **Basalt offline** and **stops automatic retries**; it only tries again after you click **Reconnect** or change the settings
+- **Offline handling**: on connection failure or timeout the panel shows **Basalt offline** and **stops automatic retries**; it tries again when you click **Reconnect**, change the settings, or close and reopen the monitor tab
 
 ## Opening the panel
 
 1. On first activation after installation, the **Basalt monitor** tab opens automatically in the right sidebar.
 2. After closing it, reopen it from the right sidebar's add-tab guide by choosing **Basalt monitor**.
+3. Every time the tab is opened or focused again, the panel automatically reconnects to Basalt once; this also re-checks immediately when it was previously offline.
 
 ## Installation
 
@@ -28,7 +29,7 @@ Install from npm:
 dsh plugin add dsh-basalt-monitor
 ```
 
-> For the first 24 hours after a release, pnpm may not resolve the newest version yet; to try it immediately, name the version, for example `dsh plugin add dsh-basalt-monitor@0.1.2`.
+> For the first 24 hours after a release, pnpm may not resolve the newest version yet; to try it immediately, name the version, for example `dsh plugin add dsh-basalt-monitor@0.1.3`.
 
 Source code: [and1lou/dsh-basalt-monitor](https://github.com/and1lou/dsh-basalt-monitor).
 
@@ -45,8 +46,8 @@ Click the gear button in the panel header to open **Connection settings**:
 | Status | Meaning | Automatic retries |
 |---|---|---|
 | Idle / Prefill / Generating / Loading / Asleep | Online; shows the live state reported by Basalt | Yes (one `/metrics` request every 2 seconds) |
-| Connecting | First connection, or the single request after clicking **Reconnect** | That request only |
-| **Basalt offline** | Connection failure, DNS failure, or a 6-second timeout | **No** |
+| Connecting | First connection, reopening the tab, or the single request after clicking **Reconnect** | That request only |
+| **Basalt offline** | Connection failure, DNS failure, or a 6-second timeout | **No** (reopening the tab, clicking **Reconnect**, or changing settings starts a new attempt) |
 | Authentication failed | Basalt returned HTTP 401 / 403, usually because the API key is missing or invalid | **No** |
 | Basalt error | Other HTTP errors, a non-JSON response, or unsupported data | **No** |
 

@@ -1198,12 +1198,23 @@ window.__ModuleLoader__.load({
       const [view, setView] = React.useState('monitor');
       const [busy, setBusy] = React.useState(false);
       const [actionError, setActionError] = React.useState('');
+      const autoReconnectRef = React.useRef(false);
 
       React.useEffect(() => {
         if (!actionError) return undefined;
         const id = setTimeout(() => setActionError(''), 7000);
         return () => clearTimeout(id);
       }, [actionError]);
+
+      // Opening (or reopening) the monitor tab always probes Basalt once.
+      // The Host stops polling after a failure, so without this a tab reopened
+      // after Basalt came back would keep showing the stale offline state.
+      React.useEffect(() => {
+        if (autoReconnectRef.current) return undefined;
+        autoReconnectRef.current = true;
+        void reconnect();
+        return undefined;
+      }, []);
 
       async function reconnect() {
         if (busy) return;
