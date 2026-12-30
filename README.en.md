@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | English
 
-A DeepSeek Harness right-sidebar plugin that shows the runtime status of a Basalt LLM inference service in real time. Its UI and interaction are inspired by `opencode-basalt-monitor`, but this is an independent DSH plugin implementation (Host + Client) with no dependency on OpenCode.
+A DeepSeek Harness right-sidebar plugin that shows the runtime status of a Basalt LLM inference service in real time.
 
 ## Features
 
